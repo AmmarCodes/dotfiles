@@ -8,3 +8,5 @@ Session.vim
 .projections.json
 .sisyphus
 .worktrees
+
+**/.claude/settings.local.json

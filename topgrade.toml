@@ -15,7 +15,7 @@ cleanup = true
 assume_yes = true
 
 # Do not ask to retry failed steps (default: false)
-no_retry = true
+# ask_retry = false
 
 # Commands to run before anything
 [pre_commands]
@@ -24,7 +24,7 @@ no_retry = true
 # Commands to run after anything
 [post_commands]
 # "Emacs Snapshot" = "rm -rf ~/.emacs.d/elpa.bak && cp -rl ~/.emacs.d/elpa ~/.emacs.d/elpa.bak"
-"Clean up brew" = "brew cleanup --prune=all"
+# "Clean up brew" = "brew cleanup --prune=all"
 "Brew drift report" = "~/.dotfiles/bin/brew-drift"
 
 # Custom commands
@@ -34,7 +34,7 @@ no_retry = true
 "Update tmux plugins" = "~/.tmux/plugins/tpm/bin/update_plugins all"
 "Fish Update Completions" = "fish_update_completions"
 "Update mise runtimes" = "mise up"
-"Clean up mise" = "mise prune --yes"
+# "Clean up mise" = "mise prune --yes"
 "Update fish plugins" = "fisher update"
 
 [composer]

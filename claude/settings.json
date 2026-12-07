@@ -12,9 +12,7 @@
     ],
     "ask": [
       "Bash(git push * main*)",
-      "Bash(git push * staging*)",
-      "Bash(git push *:main*)",
-      "Bash(git push *:staging*)",
+      "Bash(git push origin staging)",
       "Bash(git push *--force*)",
       "Bash(git push -f*)",
       "Bash(git push * -f*)",
@@ -24,7 +22,28 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus[1m]",
+  "model": "opus",
+  "skillOverrides": {
+    "agent-browser": "user-invocable-only",
+    "code-review-and-quality": "user-invocable-only",
+    "code-simplification": "user-invocable-only",
+    "context7-mcp": "user-invocable-only",
+    "design-taste-frontend": "user-invocable-only",
+    "frontend-ui-engineering": "user-invocable-only",
+    "high-end-visual-design": "user-invocable-only",
+    "image-to-code": "user-invocable-only",
+    "impeccable": "user-invocable-only",
+    "industrial-brutalist-ui": "user-invocable-only",
+    "interface-design": "user-invocable-only",
+    "interface-review": "user-invocable-only",
+    "make-interfaces-feel-better": "user-invocable-only",
+    "minimalist-ui": "user-invocable-only",
+    "redesign-existing-projects": "user-invocable-only",
+    "stitch-design-taste": "user-invocable-only",
+    "test-driven-development": "user-invocable-only",
+    "ui-ux-pro-max": "user-invocable-only",
+    "web-design-guidelines": "user-invocable-only"
+  },
   "hooks": {
     "SessionStart": [
       {
@@ -58,31 +77,9 @@
       }
     ]
   },
-  "skillOverrides": {
-    "agent-browser": "user-invocable-only",
-    "code-review-and-quality": "user-invocable-only",
-    "code-simplification": "user-invocable-only",
-    "context7-mcp": "user-invocable-only",
-    "design-taste-frontend": "user-invocable-only",
-    "frontend-ui-engineering": "user-invocable-only",
-    "high-end-visual-design": "user-invocable-only",
-    "image-to-code": "user-invocable-only",
-    "impeccable": "user-invocable-only",
-    "industrial-brutalist-ui": "user-invocable-only",
-    "interface-design": "user-invocable-only",
-    "interface-review": "user-invocable-only",
-    "make-interfaces-feel-better": "user-invocable-only",
-    "minimalist-ui": "user-invocable-only",
-    "redesign-existing-projects": "user-invocable-only",
-    "stitch-design-taste": "user-invocable-only",
-    "test-driven-development": "user-invocable-only",
-    "ui-ux-pro-max": "user-invocable-only",
-    "web-design-guidelines": "user-invocable-only"
-  },
   "enabledPlugins": {
     "php-lsp@claude-plugins-official": true,
-    "claude-md-management@anthropic-plugin-directory": true,
-    "superpowers@anthropic-plugin-directory": true,
+    "claude-md-management@anthropic-plugin-directory": false,
     "code-review-anthropics@anthropic-plugin-directory": false,
     "context7@anthropic-plugin-directory": false,
     "security-guidance@anthropic-plugin-directory": true,
@@ -109,7 +106,8 @@
   "autoMode": {
     "soft_deny": [
       "$defaults",
-      "Committing, pushing, merging or opening a merge request when the user has not asked for it in this session."
+      "Committing, pushing, merging or opening a merge request when the user has not asked for it in this session.",
+      "glab: destructive subcommands (e.g. mr merge, repo delete, issue delete)"
     ],
     "hard_deny": [
       "$defaults",

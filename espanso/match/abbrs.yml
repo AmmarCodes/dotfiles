@@ -24,3 +24,5 @@ matches:
     replace: "Alhamdulillah"
   - trigger: ";how"
     replace: "How are you?"
+  - trigger: "ins "
+    replace: "inshaAllah"

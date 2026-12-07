@@ -1,165 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "skillPath": "skills/agent-browser/SKILL.md",
-      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
-      "installedAt": "2026-06-06T09:14:18.849Z",
-      "updatedAt": "2026-11-16T06:25:06.307Z"
-    },
-    "i-have-adhd": {
-      "source": "ayghri/i-have-adhd",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
-      "skillPath": "skills/i-have-adhd/SKILL.md",
-      "skillFolderHash": "759f1e56d0d2fdd3819d2a53b81e72767c08d914",
-      "installedAt": "2026-09-11T12:51:05.896Z",
-      "updatedAt": "2026-10-07T05:47:34.003Z"
-    },
-    "context7": {
-      "source": "netresearch/context7-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/netresearch/context7-skill.git",
-      "skillPath": "skills/context7/SKILL.md",
-      "skillFolderHash": "b37a84b3b799dc646bb1819b24d0c3521bce76bf",
-      "pluginName": "context7",
-      "installedAt": "2026-10-26T13:14:29.932Z",
-      "updatedAt": "2026-10-26T13:15:19.487Z"
-    },
-    "better-accessibility": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-accessibility/SKILL.md",
-      "skillFolderHash": "2d28028caed2236244b0bb837abb8f3e148c302b",
-      "installedAt": "2026-11-03T08:32:52.647Z",
-      "updatedAt": "2026-11-22T17:23:57.436Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "better-colors": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-colors/SKILL.md",
-      "skillFolderHash": "3c3e731f1102df49cdd1f55d7ed8d34188d5c364",
-      "installedAt": "2026-11-03T08:32:52.650Z",
-      "updatedAt": "2026-11-18T05:36:22.231Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    },
-    "better-interface": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-interface/SKILL.md",
-      "skillFolderHash": "03cb6427643188ad5ef76400bb46db5df8a27180",
-      "installedAt": "2026-11-03T08:32:52.650Z",
-      "updatedAt": "2026-11-22T17:23:57.496Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "better-layout": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-layout/SKILL.md",
-      "skillFolderHash": "64e4a3435623fc682c9c80e005dba3d1ffd87654",
-      "installedAt": "2026-11-03T08:32:52.651Z",
-      "updatedAt": "2026-11-22T17:23:57.571Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "better-typography": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-typography/SKILL.md",
-      "skillFolderHash": "cb24788c1816fa115ec38ac113a1f2f6faa5fa65",
-      "installedAt": "2026-11-03T08:32:52.651Z",
-      "updatedAt": "2026-11-22T17:23:57.659Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "better-ui": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-ui/SKILL.md",
-      "skillFolderHash": "ae1d93e57d1c83da9232bb00c3a5ea723e687c4c",
-      "installedAt": "2026-11-03T08:32:52.652Z",
-      "updatedAt": "2026-11-22T17:23:57.807Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "better-writing": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/better-writing/SKILL.md",
-      "skillFolderHash": "97bbdc122d2ba81755eb5be41870588d274430f1",
-      "installedAt": "2026-11-03T08:32:52.652Z",
-      "updatedAt": "2026-11-18T05:36:22.760Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    },
-    "break": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/break/SKILL.md",
-      "skillFolderHash": "9bd23fcda95792c88180e94eb97fd57f96c68023",
-      "installedAt": "2026-11-03T08:32:52.653Z",
-      "updatedAt": "2026-11-18T05:36:22.835Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    },
-    "build-design": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/build-design/SKILL.md",
-      "skillFolderHash": "28a38cd30badf8fe9b8470a798f5bfe5224c0ded",
-      "installedAt": "2026-11-03T08:32:52.653Z",
-      "updatedAt": "2026-11-22T17:23:57.875Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "explain-interface": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/explain-interface/SKILL.md",
-      "skillFolderHash": "5cba41db62faa0bc9c334c19e7326f5f8ccdfe27",
-      "installedAt": "2026-11-03T08:32:52.654Z",
-      "updatedAt": "2026-11-18T05:36:22.946Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    },
-    "interface-review": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/interface-review/SKILL.md",
-      "skillFolderHash": "fb445a4ba1cd5b5dfee2f76daa9020811ff075f8",
-      "installedAt": "2026-11-03T08:32:52.654Z",
-      "updatedAt": "2026-11-22T17:23:57.939Z",
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
-    },
-    "state-machine": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/state-machine/SKILL.md",
-      "skillFolderHash": "332a540b521abdc9d04a5115795ebccc95372b34",
-      "installedAt": "2026-11-03T08:32:52.655Z",
-      "updatedAt": "2026-11-18T05:36:23.111Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    },
-    "variant": {
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "skillPath": "skills/variant/SKILL.md",
-      "skillFolderHash": "ed032836dd40dd22553052eb6ef268ca640c1113",
-      "installedAt": "2026-11-03T08:32:52.656Z",
-      "updatedAt": "2026-11-18T05:36:23.200Z",
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -179,5 +18,168 @@
     "warp",
     "zed",
     "hermes-agent"
-  ]
+  ],
+  "skills": {
+    "agent-browser": {
+      "installedAt": "2026-06-06T09:14:18.849Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-11-16T06:25:06.307Z"
+    },
+    "better-accessibility": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.647Z",
+      "skillFolderHash": "2d28028caed2236244b0bb837abb8f3e148c302b",
+      "skillPath": "skills/better-accessibility/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.436Z"
+    },
+    "better-colors": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.650Z",
+      "skillFolderHash": "3c3e731f1102df49cdd1f55d7ed8d34188d5c364",
+      "skillPath": "skills/better-colors/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:22.231Z"
+    },
+    "better-interface": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.650Z",
+      "skillFolderHash": "03cb6427643188ad5ef76400bb46db5df8a27180",
+      "skillPath": "skills/better-interface/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.496Z"
+    },
+    "better-layout": {
+      "commit": "102958398bc713f27ac352d84c0d3efce0544e95",
+      "installedAt": "2026-11-03T08:32:52.651Z",
+      "skillFolderHash": "cd8a4735b4bc3f1bd0f7bc84a7e2838bd354d97d",
+      "skillPath": "skills/better-layout/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-12-08T07:47:44.437Z"
+    },
+    "better-typography": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.651Z",
+      "skillFolderHash": "cb24788c1816fa115ec38ac113a1f2f6faa5fa65",
+      "skillPath": "skills/better-typography/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.659Z"
+    },
+    "better-ui": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.652Z",
+      "skillFolderHash": "ae1d93e57d1c83da9232bb00c3a5ea723e687c4c",
+      "skillPath": "skills/better-ui/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.807Z"
+    },
+    "better-writing": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.652Z",
+      "skillFolderHash": "97bbdc122d2ba81755eb5be41870588d274430f1",
+      "skillPath": "skills/better-writing/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:22.760Z"
+    },
+    "break": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.653Z",
+      "skillFolderHash": "9bd23fcda95792c88180e94eb97fd57f96c68023",
+      "skillPath": "skills/break/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:22.835Z"
+    },
+    "build-design": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.653Z",
+      "skillFolderHash": "28a38cd30badf8fe9b8470a798f5bfe5224c0ded",
+      "skillPath": "skills/build-design/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.875Z"
+    },
+    "context7": {
+      "commit": "8663ecbbb02b4d1205e9aba34108b54df1384891",
+      "installedAt": "2026-10-26T13:14:29.932Z",
+      "pluginName": "context7",
+      "skillFolderHash": "99ad23bec74a56ae21c301217982513e3ac95d21",
+      "skillPath": "skills/context7/SKILL.md",
+      "source": "netresearch/context7-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/netresearch/context7-skill.git",
+      "updatedAt": "2026-12-07T06:12:44.432Z"
+    },
+    "explain-interface": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.654Z",
+      "skillFolderHash": "5cba41db62faa0bc9c334c19e7326f5f8ccdfe27",
+      "skillPath": "skills/explain-interface/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:22.946Z"
+    },
+    "i-have-adhd": {
+      "commit": "cac5dd3efd9edbc241056c5059e0d7cf6da89311",
+      "installedAt": "2026-09-11T12:51:05.896Z",
+      "skillFolderHash": "e7eccf21fb5f410ad08e5ae2c04838b21530f0ba",
+      "skillPath": "skills/i-have-adhd/SKILL.md",
+      "source": "ayghri/i-have-adhd",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ayghri/i-have-adhd.git",
+      "updatedAt": "2026-12-06T06:18:28.277Z"
+    },
+    "interface-review": {
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "installedAt": "2026-11-03T08:32:52.654Z",
+      "skillFolderHash": "fb445a4ba1cd5b5dfee2f76daa9020811ff075f8",
+      "skillPath": "skills/interface-review/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-22T17:23:57.939Z"
+    },
+    "state-machine": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.655Z",
+      "skillFolderHash": "332a540b521abdc9d04a5115795ebccc95372b34",
+      "skillPath": "skills/state-machine/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:23.111Z"
+    },
+    "variant": {
+      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
+      "installedAt": "2026-11-03T08:32:52.656Z",
+      "skillFolderHash": "ed032836dd40dd22553052eb6ef268ca640c1113",
+      "skillPath": "skills/variant/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "updatedAt": "2026-11-18T05:36:23.200Z"
+    }
+  },
+  "version": 3
 }
