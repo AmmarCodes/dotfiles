@@ -30,14 +30,14 @@
       "updatedAt": "2026-11-16T06:25:06.307Z"
     },
     "better-accessibility": {
-      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "commit": "185cb53a3035d48212cb9b553770400c89e249f3",
       "installedAt": "2026-11-03T08:32:52.647Z",
-      "skillFolderHash": "2d28028caed2236244b0bb837abb8f3e148c302b",
+      "skillFolderHash": "8909adb2d824a7757bc6b332b98277b076c06c1a",
       "skillPath": "skills/better-accessibility/SKILL.md",
       "source": "jakubkrehel/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "updatedAt": "2026-11-22T17:23:57.436Z"
+      "updatedAt": "2026-12-09T09:06:39.502Z"
     },
     "better-colors": {
       "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
@@ -99,16 +99,6 @@
       "sourceUrl": "https://github.com/jakubkrehel/skills.git",
       "updatedAt": "2026-11-18T05:36:22.760Z"
     },
-    "break": {
-      "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
-      "installedAt": "2026-11-03T08:32:52.653Z",
-      "skillFolderHash": "9bd23fcda95792c88180e94eb97fd57f96c68023",
-      "skillPath": "skills/break/SKILL.md",
-      "source": "jakubkrehel/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
-      "updatedAt": "2026-11-18T05:36:22.835Z"
-    },
     "build-design": {
       "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
       "installedAt": "2026-11-03T08:32:52.653Z",
@@ -129,6 +119,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/netresearch/context7-skill.git",
       "updatedAt": "2026-12-07T06:12:44.432Z"
+    },
+    "conventional-commit": {
+      "commit": "fd7ed59cc7f06e827716d93460fd830fab64a4ac",
+      "installedAt": "2026-12-10T12:39:22.904Z",
+      "skillFolderHash": "2dd6528ab4c12198e4805ea62739f7c51d0dd51d",
+      "skillPath": "skills/conventional-commit/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-12-10T12:39:22.904Z"
     },
     "explain-interface": {
       "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
@@ -159,6 +159,86 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubkrehel/skills.git",
       "updatedAt": "2026-11-22T17:23:57.939Z"
+    },
+    "interview-me": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-12-10T12:42:40.039Z",
+      "skillFolderHash": "2a391376521dee060881b7edc676e58a564616f2",
+      "skillPath": "skills/interview-me/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T12:42:40.039Z"
+    },
+    "json-canvas": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.133Z",
+      "skillFolderHash": "d12c019d3e0601518a6c0d0cd3fe03f85d44e5b0",
+      "skillPath": "plugins/obsidian/skills/json-canvas/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.133Z"
+    },
+    "knap": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.136Z",
+      "skillFolderHash": "69479d0ca78c2b3290a16492d5fd04fddd8f239a",
+      "skillPath": "plugins/obsidian/skills/knap/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.136Z"
+    },
+    "obsidian-bases": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.137Z",
+      "skillFolderHash": "a8caaad0163e85df56a2383c9ce23e0a98514766",
+      "skillPath": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.137Z"
+    },
+    "obsidian-cli": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.139Z",
+      "skillFolderHash": "7895d744e94b22beeac2174a3fbe0835420f3697",
+      "skillPath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.139Z"
+    },
+    "obsidian-headless": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.140Z",
+      "skillFolderHash": "0b618fb52af5988fab8b31c8892b8b414d143fca",
+      "skillPath": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.140Z"
+    },
+    "obsidian-markdown": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-12-10T12:04:08.141Z",
+      "skillFolderHash": "9b92de4889980e903edfa2865f3401d08d782c3e",
+      "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+      "source": "obsidianmd/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills.git",
+      "updatedAt": "2026-12-10T12:04:08.141Z"
+    },
+    "rtl-web-development": {
+      "commit": "1ec272067680f404efd231a594f8e13e89772b47",
+      "installedAt": "2026-12-10T12:05:27.971Z",
+      "skillFolderHash": "1ec272067680f404efd231a594f8e13e89772b47",
+      "skillPath": "SKILL.md",
+      "source": "AmmarCodes/rtl-web-development-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/AmmarCodes/rtl-web-development-skill.git",
+      "updatedAt": "2026-12-10T12:05:27.971Z"
     },
     "state-machine": {
       "commit": "276449adf5fa509adaab842b3559cb375ca868a4",
