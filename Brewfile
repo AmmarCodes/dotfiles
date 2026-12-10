@@ -71,7 +71,6 @@ cask "elgato-camera-hub"
 # Cross-platform Text Expander written in Rust
 cask "espanso"
 cask "font-cascadia-mono"
-cask "font-geist-mono"
 cask "font-google-sans-code"
 cask "font-jetbrains-mono-nerd-font"
 cask "font-lilex"
