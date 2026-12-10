@@ -61,6 +61,7 @@
       force: true
       path: fish/**
     ~/.config/nvim/: nvim
+    ~/.config/rex/: rex
     ~/.config/ghostty/:
       glob: true
       force: true
