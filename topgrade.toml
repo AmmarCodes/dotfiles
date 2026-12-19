@@ -6,7 +6,19 @@
 
 [misc]
 # Disable specific steps - same options as the command line flag
-disable = ["system", "containers", "gcloud", "yazi", "gem", "pnpm", "vim", "pi"]
+disable = [
+  "system",
+  "containers",
+  "gcloud",
+  "yazi",
+  "gem",
+  "pnpm",
+  "vim",
+  "pi",
+  "cargo",
+  "uv",
+  "hermes_agent"
+]
 
 # Cleanup temporary or old files (default: false)
 cleanup = true

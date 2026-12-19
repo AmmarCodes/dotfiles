@@ -6,7 +6,7 @@ description: "Use when looking up library documentation, API references, framewo
 license: "(MIT AND CC-BY-SA-4.0)"
 compatibility: "Requires curl 7.55 or later, jq."
 metadata:
-  version: "1.7.4"
+  version: "1.7.5"
   repository: "https://github.com/lufox-digital/context7-skill"
   author: "Lufox Digital GmbH"
 allowed-tools:

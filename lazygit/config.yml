@@ -1,18 +1,11 @@
 gui:
   theme:
-    activeBorderColor:
-      - "#babbf1"
-      - bold
-    inactiveBorderColor:
-      - "#a5adce"
-    searchingActiveBorderColor:
-      - "#e5c890"
-    optionsTextColor:
-      - "#8caaee"
-    selectedLineBgColor:
-      - "#414559"
-    inactiveViewSelectedLineBgColor:
-      - "#737994"
+    activeBorderColor: ['#81a1c1', bold]
+    inactiveBorderColor: ['#667080']
+    searchingActiveBorderColor: ['#81a1c1', bold]
+    optionsTextColor: ['#81a1c1']
+    selectedLineBgColor: ['#434c5e']
+    inactiveViewSelectedLineBgColor: ['#343b49']
     cherryPickedCommitFgColor:
       - "#babbf1"
     cherryPickedCommitBgColor:
@@ -52,8 +45,7 @@ gui:
 git:
   diffRenderers:
     - command: "delta --dark --paging=never"
-  log:
-    order: default
+  log: {}
   autoForwardBranches: allBranches
 update:
   # One of: 'prompt' (default) | 'background' | 'never'

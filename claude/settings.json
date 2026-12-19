@@ -11,8 +11,8 @@
       "Read(**/.env.staging)"
     ],
     "ask": [
-      "Bash(git push * main*)",
       "Bash(git push origin staging)",
+      "Bash(git push origin main)",
       "Bash(git push *--force*)",
       "Bash(git push -f*)",
       "Bash(git push * -f*)",
@@ -42,7 +42,21 @@
     "stitch-design-taste": "user-invocable-only",
     "test-driven-development": "user-invocable-only",
     "ui-ux-pro-max": "user-invocable-only",
-    "web-design-guidelines": "user-invocable-only"
+    "web-design-guidelines": "user-invocable-only",
+    "build-design": "user-invocable-only",
+    "conventional-commit": "user-invocable-only",
+    "defuddle": "user-invocable-only",
+    "humanizer": "user-invocable-only",
+    "image": "user-invocable-only",
+    "knap": "user-invocable-only",
+    "nested-border-radius": "user-invocable-only",
+    "obsidian-bases": "user-invocable-only",
+    "obsidian-cli": "user-invocable-only",
+    "obsidian-headless": "user-invocable-only",
+    "obsidian-markdown": "user-invocable-only",
+    "ponytail": "user-invocable-only",
+    "rtl-web-development": "user-invocable-only",
+    "video": "user-invocable-only"
   },
   "hooks": {
     "SessionStart": [
