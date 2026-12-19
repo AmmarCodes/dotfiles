@@ -5,9 +5,41 @@ return {
     ft = { "ruby", "eruby", "vim", "lua", "bash" },
   },
   {
-    "mrjones2014/smart-splits.nvim",
-    event = "VeryLazy",
-    config = true,
+    "tenfyzhong/rex.nvim",
+    cond = function()
+      return (vim.env.REX_SESSION ~= nil and vim.env.REX_SESSION ~= "") or vim.env.TERM_PROGRAM == "rex"
+    end,
+    opts = {},
+    keys = {
+      {
+        "<C-h>",
+        function()
+          require("rex").move_left()
+        end,
+        mode = { "n", "t" },
+      },
+      {
+        "<C-j>",
+        function()
+          require("rex").move_bottom()
+        end,
+        mode = { "n", "t" },
+      },
+      {
+        "<C-k>",
+        function()
+          require("rex").move_top()
+        end,
+        mode = { "n", "t" },
+      },
+      {
+        "<C-l>",
+        function()
+          require("rex").move_right()
+        end,
+        mode = { "n", "t" },
+      },
+    },
   },
   {
     "dkarter/bullets.vim",
